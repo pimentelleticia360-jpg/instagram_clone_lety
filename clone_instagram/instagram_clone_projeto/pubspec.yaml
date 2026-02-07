@@ -1,0 +1,29 @@
+name: instagram_clone_projeto
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.8
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+# AQUI ESTA A PARTE IMPORTANTE
+flutter:
+  uses-material-design: true
+
+  # Lista de imagens que vamos usar
+  assets:
+    - assets/topo.png
+    - assets/stories.png
+    - assets/post.png
+    - assets/menu.png
